@@ -1,0 +1,190 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+    <PropertyGroup>
+        <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+        <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+        <ProjectGuid>{33F3DF38-17A3-4F0A-9D58-DD3B5FB43587}</ProjectGuid>
+        <OutputType>Library</OutputType>
+        <AppDesignerFolder>Properties</AppDesignerFolder>
+        <RootNamespace>PkgPicker</RootNamespace>
+        <AssemblyName>LcdPkgPicker</AssemblyName>
+        <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+        <FileAlignment>512</FileAlignment>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+        <PlatformTarget>AnyCPU</PlatformTarget>
+        <DebugSymbols>true</DebugSymbols>
+        <DebugType>full</DebugType>
+        <Optimize>false</Optimize>
+        <OutputPath>bin\Debug\</OutputPath>
+        <DefineConstants>DEBUG;TRACE</DefineConstants>
+        <ErrorReport>prompt</ErrorReport>
+        <WarningLevel>4</WarningLevel>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+        <PlatformTarget>AnyCPU</PlatformTarget>
+        <DebugType>pdbonly</DebugType>
+        <Optimize>true</Optimize>
+        <OutputPath>bin\Release\</OutputPath>
+        <DefineConstants>TRACE</DefineConstants>
+        <ErrorReport>prompt</ErrorReport>
+        <WarningLevel>4</WarningLevel>
+    </PropertyGroup>
+    <ItemGroup>
+        <Reference Include="SimplSharpAutoUpdateInterface, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1099c178b3b54c3b, processorArchitecture=MSIL">
+          <HintPath>packages\Crestron.SimplSharp.SDK.Library.2.21.133\lib\net47\SimplSharpAutoUpdateInterface.dll</HintPath>
+        </Reference>
+        <Reference Include="SimplSharpCloudClientInterface, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1099c178b3b54c3b, processorArchitecture=MSIL">
+          <HintPath>packages\Crestron.SimplSharp.SDK.Library.2.21.133\lib\net47\SimplSharpCloudClientInterface.dll</HintPath>
+        </Reference>
+        <Reference Include="SimplSharpCryptographyInterface, Version=1.0.6197.21123, Culture=neutral, PublicKeyToken=1099c178b3b54c3b, processorArchitecture=MSIL">
+          <HintPath>packages\Crestron.SimplSharp.SDK.Library.2.21.133\lib\net47\SimplSharpCryptographyInterface.dll</HintPath>
+        </Reference>
+        <Reference Include="SimplSharpCustomAttributesInterface, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1099c178b3b54c3b, processorArchitecture=MSIL">
+          <HintPath>packages\Crestron.SimplSharp.SDK.Library.2.21.133\lib\net47\SimplSharpCustomAttributesInterface.dll</HintPath>
+        </Reference>
+        <Reference Include="SimplSharpCWSHelperInterface, Version=2.0.0.0, Culture=neutral, PublicKeyToken=1099c178b3b54c3b, processorArchitecture=MSIL">
+          <HintPath>packages\Crestron.SimplSharp.SDK.Library.2.21.133\lib\net47\SimplSharpCWSHelperInterface.dll</HintPath>
+        </Reference>
+        <Reference Include="SimplSharpExchangeWebServices, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1099c178b3b54c3b, processorArchitecture=MSIL">
+          <HintPath>packages\Crestron.SimplSharp.SDK.Library.2.21.133\lib\net47\SimplSharpExchangeWebServices.dll</HintPath>
+        </Reference>
+        <Reference Include="SimplSharpHelperInterface, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1099c178b3b54c3b, processorArchitecture=MSIL">
+          <HintPath>packages\Crestron.SimplSharp.SDK.Library.2.21.133\lib\net47\SimplSharpHelperInterface.dll</HintPath>
+        </Reference>
+        <Reference Include="SimplSharpNewtonsoft, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1099c178b3b54c3b, processorArchitecture=MSIL">
+          <HintPath>packages\Crestron.SimplSharp.SDK.Library.2.21.133\lib\net47\SimplSharpNewtonsoft.dll</HintPath>
+        </Reference>
+        <Reference Include="SimplSharpOnvifInterface, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1099c178b3b54c3b, processorArchitecture=MSIL">
+          <HintPath>packages\Crestron.SimplSharp.SDK.Library.2.21.133\lib\net47\SimplSharpOnvifInterface.dll</HintPath>
+        </Reference>
+        <Reference Include="SimplSharpProgrammingInterfaces, Version=1.0.0.0, Culture=neutral, PublicKeyToken=1099c178b3b54c3b, processorArchitecture=MSIL">
+          <HintPath>packages\Crestron.SimplSharp.SDK.Library.2.21.133\lib\net47\SimplSharpProgrammingInterfaces.dll</HintPath>
+        </Reference>
+        <Reference Include="SimplSharpReflectionInterface, Version=1.0.5583.25238, Culture=neutral, PublicKeyToken=1099c178b3b54c3b, processorArchitecture=MSIL">
+          <HintPath>packages\Crestron.SimplSharp.SDK.Library.2.21.133\lib\net47\SimplSharpReflectionInterface.dll</HintPath>
+        </Reference>
+        <Reference Include="SimplSharpSQLHelperInterface, Version=1.0.92.0, Culture=neutral, PublicKeyToken=1099c178b3b54c3b, processorArchitecture=MSIL">
+          <HintPath>packages\Crestron.SimplSharp.SDK.Library.2.21.133\lib\net47\SimplSharpSQLHelperInterface.dll</HintPath>
+        </Reference>
+        <Reference Include="SimplSharpTimerEventInterface, Version=1.0.6197.20052, Culture=neutral, PublicKeyToken=1099c178b3b54c3b, processorArchitecture=MSIL">
+          <HintPath>packages\Crestron.SimplSharp.SDK.Library.2.21.133\lib\net47\SimplSharpTimerEventInterface.dll</HintPath>
+        </Reference>
+        <Reference Include="System" />
+        <Reference Include="System.Core" />
+        <Reference Include="System.Data" />
+        <Reference Include="System.Xml" />
+    </ItemGroup>
+    <ItemGroup>
+        <Compile Include="PkgPicker.cs" />
+        <Compile Include="Properties\AssemblyInfo.cs" />
+    </ItemGroup>
+    <ItemGroup>
+      <None Include="packages.config" />
+    </ItemGroup>
+    <ItemGroup>
+      <Content Include="Module\LCDPackagePicker.usp" />
+      <Content Include="Tools\7zip\7za.exe" />
+      <Content Include="Tools\SimplPlus\AnalyticsEngineNET.dll" />
+      <Content Include="Tools\SimplPlus\AnalyticsEngineWrapper.dll" />
+      <Content Include="Tools\SimplPlus\BsSndRpt.exe" />
+      <Content Include="Tools\SimplPlus\BugSplat.dll" />
+      <Content Include="Tools\SimplPlus\BugSplatRc.dll" />
+      <Content Include="Tools\SimplPlus\CDbDvc.dll" />
+      <Content Include="Tools\SimplPlus\Cm2CtrlDbx.ocx" />
+      <Content Include="Tools\SimplPlus\cmcff32.dll" />
+      <Content Include="Tools\SimplPlus\cmcfgmgr.dll" />
+      <Content Include="Tools\SimplPlus\cmCfgTrX.ocx" />
+      <Content Include="Tools\SimplPlus\CmCtrlDB.dll" />
+      <Content Include="Tools\SimplPlus\CmCtrls.dll" />
+      <Content Include="Tools\SimplPlus\cmcvtbin.dll" />
+      <Content Include="Tools\SimplPlus\CmDbBase.dll" />
+      <Content Include="Tools\SimplPlus\CmDbMgr.dll" />
+      <Content Include="Tools\SimplPlus\CmDeviceError.dll" />
+      <Content Include="Tools\SimplPlus\Cmiol32.dll" />
+      <Content Include="Tools\SimplPlus\CmIrMgr.dll" />
+      <Content Include="Tools\SimplPlus\Cmntvw32.dll" />
+      <Content Include="Tools\SimplPlus\CmSerMgr.dll" />
+      <Content Include="Tools\SimplPlus\CmSmplLt.dll" />
+      <Content Include="Tools\SimplPlus\CMTIO32.dll" />
+      <Content Include="Tools\SimplPlus\ConnectionByLocation.xsl" />
+      <Content Include="Tools\SimplPlus\connectionsheet.xsl" />
+      <Content Include="Tools\SimplPlus\Crestron.Tools.SIMPLSharp.Services.dll" />
+      <Content Include="Tools\SimplPlus\CrestronLogo.png" />
+      <Content Include="Tools\SimplPlus\Crestron_Release_Notes_2014.png" />
+      <Content Include="Tools\SimplPlus\CSCompilerWrapper.dll" />
+      <Content Include="Tools\SimplPlus\CSharpCompiler.dll" />
+      <Content Include="Tools\SimplPlus\dbghelp.dll" />
+      <Content Include="Tools\SimplPlus\DotNetCompactFrameWork_Install.exe" />
+      <Content Include="Tools\SimplPlus\doxygen.png" />
+      <Content Include="Tools\SimplPlus\DUNZIP32.DLL" />
+      <Content Include="Tools\SimplPlus\DZIP32.DLL" />
+      <Content Include="Tools\SimplPlus\Errlog32.dll" />
+      <Content Include="Tools\SimplPlus\HD-MD-4K-E Connection Manager v1.0.csh" />
+      <Content Include="Tools\SimplPlus\index.html" />
+      <Content Include="Tools\SimplPlus\Interop.CAPICOM.dll" />
+      <Content Include="Tools\SimplPlus\Ionic.Zip.dll" />
+      <Content Include="Tools\SimplPlus\Legal.chm" />
+      <Content Include="Tools\SimplPlus\logogr.jpg" />
+      <Content Include="Tools\SimplPlus\Microsoft.ApplicationInsights.dll" />
+      <Content Include="Tools\SimplPlus\Mono.Cecil.dll" />
+      <Content Include="Tools\SimplPlus\Mono.Cecil.Pdb.dll" />
+      <Content Include="Tools\SimplPlus\Mono.Cecil.Rocks.dll" />
+      <Content Include="Tools\SimplPlus\Newtonsoft.Json.dll" />
+      <Content Include="Tools\SimplPlus\pages.html" />
+      <Content Include="Tools\SimplPlus\S2_SPlsCplr.dll" />
+      <Content Include="Tools\SimplPlus\S2_SPlsGnu.dll" />
+      <Content Include="Tools\SimplPlus\S3_SPls.exe" />
+      <Content Include="Tools\SimplPlus\S3_SPlsCplr.dll" />
+      <Content Include="Tools\SimplPlus\S3_SPlsDbgr.dll" />
+      <Content Include="Tools\SimplPlus\S3_SPlsProj.dll" />
+      <Content Include="Tools\SimplPlus\SIMPL Windows Help Topic" />
+      <Content Include="Tools\SimplPlus\Simpl+lr.chm" />
+      <Content Include="Tools\SimplPlus\simpl.html" />
+      <Content Include="Tools\SimplPlus\simpl_release_notes.html" />
+      <Content Include="Tools\SimplPlus\SmplCplr.dll" />
+      <Content Include="Tools\SimplPlus\SmplProj.dll" />
+      <Content Include="Tools\SimplPlus\smpwin.exe" />
+      <Content Include="Tools\SimplPlus\smpwin.ico" />
+      <Content Include="Tools\SimplPlus\SmpWin.ini" />
+      <Content Include="Tools\SimplPlus\SPlusCC.exe" />
+      <Content Include="Tools\SimplPlus\SPlusUtilities.dll" />
+      <Content Include="Tools\SimplPlus\SSharpUtilities.dll" />
+      <Content Include="Tools\SimplPlus\swinrel.css" />
+      <Content Include="Tools\SimplPlus\tabs.css" />
+      <Content Include="Tools\SimplPlus\tab_b.gif" />
+      <Content Include="Tools\SimplPlus\tab_l.gif" />
+      <Content Include="Tools\SimplPlus\tab_r.gif" />
+      <Content Include="Tools\SimplPlus\Trackerbird.dll" />
+      <Content Include="Tools\SimplPlus\unins000.dat" />
+      <Content Include="Tools\SimplPlus\unins000.exe" />
+      <Content Include="Tools\SimplPlus\unins001.dat" />
+      <Content Include="Tools\SimplPlus\unins001.exe" />
+      <Content Include="Tools\SimplPlus\UtilitiesInterface_CLI.dll" />
+      <Content Include="Tools\SimplPlus\vcredist_2008SP1_x86.exe" />
+      <Content Include="Tools\SimplPlus\Version.ini" />
+      <Content Include="Tools\SimplPlus\XMLDoc.dll" />
+    </ItemGroup>
+    <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+    <Import Project="packages\Crestron.SimplSharp.SDK.Library.2.21.133\build\Crestron.SimplSharp.SDK.Library.targets" Condition="Exists('packages\Crestron.SimplSharp.SDK.Library.2.21.133\build\Crestron.SimplSharp.SDK.Library.targets')" />
+    <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+      <PropertyGroup>
+        <ErrorText>This project references NuGet package(s) that are missing on this computer. Enable NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105.The missing file is {0}.</ErrorText>
+      </PropertyGroup>
+      <Error Condition="!Exists('packages\Crestron.SimplSharp.SDK.Library.2.21.133\build\Crestron.SimplSharp.SDK.Library.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Crestron.SimplSharp.SDK.Library.2.21.133\build\Crestron.SimplSharp.SDK.Library.targets'))" />
+    </Target>
+    <Target Name="AfterBuild">
+        <PropertyGroup>
+            <ModuleFolder>$(SolutionDir)\Module\</ModuleFolder>
+
+        </PropertyGroup>
+
+        <GetAssemblyIdentity AssemblyFiles="$(TargetPath)">
+            <Output TaskParameter="Assemblies" ItemName="Assembly" />
+        </GetAssemblyIdentity>
+        <Exec Command="if /I $(ConfigurationName) == Release COPY $(TargetDir)$(AssemblyName).clz Module\$(AssemblyName).clz /Y" />
+        <Exec Command="if /I $(ConfigurationName) == Release  $(SolutionDir)tools\SimplPlus\SPlusCC.exe \rebuild $(ModuleFolder)LCDPackagePicker.usp \target series4" />
+
+    </Target>
+</Project>
